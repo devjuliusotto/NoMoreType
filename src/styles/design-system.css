@@ -1,0 +1,126 @@
+:root {
+  --nmt-black: #000000;
+  --nmt-white: #ffffff;
+  --nmt-lime: #cfff48;
+  --nmt-dark-lime: #a6d02f;
+  --nmt-mint: #4affd4;
+  --nmt-dark-mint: #1dbf94;
+  --nmt-purple: #bc9cff;
+  --nmt-dark-purple: #8362e0;
+  --nmt-rose: #ffbecd;
+  --nmt-dark-rose: #dc8196;
+  --nmt-orange: #ffa14a;
+  --nmt-dark-orange: #ca680e;
+  --nmt-gray-100: #f6f6f2;
+  --nmt-gray-300: #d7d7d0;
+  --nmt-gray-700: #333333;
+  --nmt-font: "Roboto Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: var(--nmt-font);
+  color: var(--nmt-white);
+  background: var(--nmt-black);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: var(--nmt-black);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+.eyebrow,
+.button,
+.nav-item {
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: clamp(3rem, 9vw, 6.5rem);
+  line-height: 0.86;
+  font-weight: 900;
+}
+
+h2 {
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  line-height: 0.88;
+  font-weight: 900;
+}
+
+p {
+  color: var(--nmt-gray-300);
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+
+.eyebrow {
+  color: var(--nmt-lime);
+  font-weight: 900;
+  font-size: 0.9rem;
+}
+
+.panel {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.button {
+  min-height: 56px;
+  border: 1px solid var(--nmt-lime);
+  border-radius: 6px;
+  padding: 0 28px;
+  color: var(--nmt-black);
+  background: var(--nmt-lime);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.button.secondary {
+  color: var(--nmt-white);
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.32);
+}
+
+.button.ghost {
+  color: var(--nmt-white);
+  background: transparent;
+  border-color: transparent;
+}
+
+.button:hover {
+  background: var(--nmt-mint);
+  border-color: var(--nmt-mint);
+}
+
+.button.secondary:hover,
+.button.ghost:hover {
+  color: var(--nmt-black);
+}
